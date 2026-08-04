@@ -1,0 +1,182 @@
+/* Paleta de Cores Minecraft */
+:root {
+    --bg-dark: #1a120b;
+    --dirt-brown: #3c2f2f;
+    --grass-green: #4a7227;
+    --grass-light: #5c8e32;
+    --stone-gray: #4a4a4a;
+    --text-light: #f0f0f0;
+    --text-yellow: #fdb813;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-dark);
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(0, 0, 0, 0.4) 1px, transparent 1px);
+    background-size: 20px 20px; /* Efeito quadriculado de fundo */
+    color: var(--text-light);
+    font-family: 'Share Tech Mono', monospace;
+    padding-bottom: 40px;
+}
+
+/* Efeito Geral de Borda Pixelada (Estilo GUI do Minecraft) */
+.pixel-box {
+    border: 4px solid #000;
+    box-shadow: inset -4px -4px #222, inset 4px 4px #aaa;
+}
+
+/* Cabeçalho */
+header {
+    max-width: 800px;
+    margin: 40px auto 20px auto;
+    padding: 0 20px;
+}
+
+.header-container {
+    background-color: var(--dirt-brown);
+    padding: 30px;
+    text-align: center;
+    border-top: 10px solid var(--grass-green); /* Camada de grama sobre a terra */
+}
+
+.logo {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 1.8rem;
+    color: #fff;
+    text-shadow: 4px 4px 0px #000;
+    margin-bottom: 15px;
+    animation: floating 3s ease-in-out infinite;
+}
+
+.logo span {
+    color: var(--text-yellow);
+}
+
+.subtitle {
+    font-family: 'VT323', monospace;
+    font-size: 1.6rem;
+    color: #a9a9a9;
+}
+
+/* Área do Post */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.post-card {
+    background-color: var(--stone-gray);
+    padding: 40px 30px 30px 30px;
+    position: relative;
+    margin-top: 20px;
+}
+
+.post-badge {
+    position: absolute;
+    top: -15px;
+    left: 20px;
+    background-color: var(--text-yellow);
+    color: #000;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 0.65rem;
+    padding: 6px 12px;
+    border: 3px solid #000;
+}
+
+h2 {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 1.1rem;
+    line-height: 1.5;
+    color: #fff;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 0px #000;
+}
+
+.post-meta {
+    font-size: 0.9rem;
+    color: #bbbbbb;
+    margin-bottom: 25px;
+    border-bottom: 2px dashed rgba(255,255,255,0.2);
+    padding-bottom: 10px;
+}
+
+.post-content {
+    font-size: 1.15rem;
+    line-height: 1.6;
+    color: #e0e0e0;
+    margin-bottom: 35px;
+}
+
+/* Botão Estilo Menu do Minecraft */
+.minecraft-btn {
+    position: relative;
+    background-color: #999;
+    border: 3px solid #000;
+    box-shadow: inset -3px -3px #444, inset 3px 3px #fff;
+    padding: 10px 20px;
+    cursor: pointer;
+    outline: none;
+    transition: transform 0.1s;
+}
+
+.minecraft-btn:hover {
+    background-color: #7fa43b; /* Fica esverdeado no hover */
+    box-shadow: inset -3px -3px #455d21, inset 3px 3px #b2e652;
+}
+
+.minecraft-btn:active {
+    box-shadow: inset 3px 3px #444, inset -3px -3px #fff;
+    transform: translateY(2px);
+}
+
+.btn-text {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 0.75rem;
+    color: #fff;
+    text-shadow: 2px 2px 0px #000;
+}
+
+/* Seção do Contador */
+.like-section {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.counter-display {
+    background-color: #000;
+    padding: 8px 15px;
+    border: 2px solid #555;
+}
+
+#likeCount {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 1rem;
+    color: var(--text-yellow);
+}
+
+.pixel-text {
+    font-family: 'VT323', monospace;
+    font-size: 1.4rem;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #777;
+}
+
+/* Animação de Flutuação (Efeito de Item Dropado no Chão) */
+@keyframes floating {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-8px); }
+    100% { transform: translateY(0px); }
+}
